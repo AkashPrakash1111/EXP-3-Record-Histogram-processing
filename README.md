@@ -1,7 +1,7 @@
 # Histogram Equalization Using OpenCV
 
-## Name: Joel John Jobinse
-## Reg No: 212223240062
+## Name: AKASH PRAKASH
+## Reg No: 212224240008
 
 ## Aim
 
